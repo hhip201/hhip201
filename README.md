@@ -3,7 +3,7 @@
 I am **Nguyen Hiep** (people call me **Hip**), an alumni of [Nguyen Huu Canh High School](http://nhc.edu.vn/). I'm a tech enthusiast and self-taught developer passionate about Python, web apps, and practical automation tools. Always open to learning new tech, building cool projects, and collaborating on interesting ideas. Feel free to connect with me:
 
 [![GitHub Badge](https://img.shields.io/badge/-hhip201-181717?style=flat-square&logo=github&logoColor=white&link=https://github.com/hhip201)](https://github.com/hhip201)
-[![Email Badge](https://img.shields.io/badge/-your.email%40example.com-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:your.hiepiqahihi@gmail.com)](mailto:hiepiqahihi@gmail.com)
+[![Email Badge](https://img.shields.io/badge/-your.email%40example.com-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:hiepiqahihi@gmail.com)](mailto:hiepiqahihi@gmail.com)
 
 ## ⚡ Technologies
 
